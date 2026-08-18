@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>💋 Клуб Интимного Удовольствия</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+:root{--bg:#0d0515;--surface:#1a0a2e;--accent:#ff2d78;--accent2:#ff6b9d;--gold:#ffd700;--text:#fff;--muted:#9a8ab5;--hot:#ff0040;--neon:#0ff}
+html,body{height:100%;overflow-x:hidden}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;display:flex;flex-direction:column;align-items:center}
+.app{width:100%;max-width:440px;height:100dvh;display:flex;flex-direction:column;overflow:hidden;margin:0 auto;padding:0}
+.header{padding:20px 16px 12px;text-align:center;flex-shrink:0;background:linear-gradient(180deg,rgba(255,0,64,.15) 0%,transparent 100%);border-bottom:1px solid rgba(255,45,120,.2)}
+.logo{font-size:52px;display:block;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+h1{font-size:24px;font-weight:800;background:linear-gradient(135deg,var(--hot),var(--gold));-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin:6px 0 4px;text-shadow:0 0 30px rgba(255,0,64,.3)}
+.subtitle{font-size:12px;color:var(--muted);letter-spacing:1px}
+.content{flex:1;overflow-y:auto;padding:0 8px 20px;-webkit-overflow-scrolling:touch}
+.card{background:var(--surface);border-radius:20px;padding:18px;margin-bottom:12px;border:1px solid rgba(255,45,120,.1)}
+.card h2{font-size:17px;margin-bottom:14px;color:var(--accent2);text-align:center;font-weight:600}
+.progress{display:flex;gap:5px;margin-bottom:16px}
+.progress .dot{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.1)}
+.progress .dot.active{background:var(--accent);box-shadow:0 0 10px var(--accent)}
+.question{margin-bottom:18px}
+.question p{font-size:14px;margin-bottom:12px;color:var(--muted);text-align:center;font-weight:500}
+.grid{display:grid;gap:10px;align-items:stretch;min-width:0;max-width:100%}
+.grid:not(.grid-5):not(.grid-4x4){grid-template-columns:repeat(4,1fr);min-width:0;max-width:100%}
+.grid::after{content:''}
+.grid-5{grid-template-columns:repeat(5,1fr);gap:4px;min-width:0;max-width:100%}
+.grid-4x4{grid-template-columns:repeat(4,1fr);gap:6px;min-width:0;max-width:100%}
+.grid-3{grid-template-columns:repeat(3,1fr);gap:10px;min-width:0;max-width:100%}
+@media (max-width: 420px) {
+  html, body {overflow-x:hidden !important}
+  .app{max-width:100vw !important;overflow:hidden !important}
+  .content{overflow-x:hidden !important;padding:0 10px 18px !important}
+  .grid-5{grid-template-columns:repeat(5,1fr);gap:5px !important}
+  .grid-4x4,.grid:not(.grid-5):not(.grid-4x4){grid-template-columns:repeat(4,1fr);gap:6px !important}
+  .grid-3{grid-template-columns:repeat(3,1fr);gap:8px !important}
+  .btn-option{padding:8px 4px;border-radius:10px !important;overflow:hidden !important}
+  .btn-option .icon{font-size:22px !important;margin-bottom:5px !important}
+  .grid-5 .btn-option .icon{font-size:20px !important}
+  .grid-4x4 .btn-option .icon, .grid:not(.grid-5):not(.grid-4x4) .btn-option .icon{font-size:21px !important}
+  .btn-option .label{font-size:9px !important;line-height:1.2 !important}
+  .grid-5 .btn-option .label{font-size:8px !important}
+  .grid-4x4 .btn-option .label, .grid:not(.grid-5):not(.grid-4x4) .btn-option .label{font-size:9px !important}
+  .category-label{font-size:12px !important;margin:14px 0 8px !important;padding:0 4px !important}
+  .header{padding:18px 14px 14px !important}
+  .logo{font-size:52px !important}
+  h1{font-size:24px !important}
+  .subtitle{font-size:13px !important}
+  .card{padding:18px !important;margin-bottom:14px !important}
+  .card h2{font-size:17px !important;margin-bottom:16px !important}
+}
+.category-label{font-size:13px;font-weight:600;color:var(--accent);margin:16px 0 10px;text-transform:uppercase;letter-spacing:1px;text-align:center}
+.btn-option{background:rgba(255,255,255,.03);border:1.5px solid transparent;border-radius:8px;padding:6px 2px;text-align:center;cursor:pointer;transition:all .18s;display:flex;flex-direction:column;align-items:center;justify-content:center;aspect-ratio:1/1;box-sizing:border-box;min-width:0;max-width:100%;overflow:hidden}
+.grid-5 .btn-option{padding:4px 1px}
+.btn-option{background:rgba(255,255,255,.03);border:1.5px solid transparent;border-radius:10px;padding:12px 6px;text-align:center;cursor:pointer;transition:all .18s;display:flex;flex-direction:column;align-items:center;justify-content:center;aspect-ratio:1/1;box-sizing:border-box;min-width:0;max-width:100%;overflow:hidden}
+.grid-5 .btn-option{padding:10px 4px}
+.grid-4x4 .btn-option, .grid:not(.grid-5):not(.grid-4x4) .btn-option{padding:11px 5px}
+.btn-option .icon{font-size:28px;display:block;line-height:1.1;margin-bottom:6px}
+.grid-5 .btn-option .icon{font-size:24px}
+.grid-4x4 .btn-option .icon, .grid:not(.grid-5):not(.grid-4x4) .btn-option .icon{font-size:26px}
+.btn-option .label{font-size:11px;color:var(--muted);display:block;line-height:1.2;text-align:center;word-break:break-word;max-width:100%}
+.btn-option.selected{border-color:#ff0040!important;background:rgba(255,0,64,0.2)!important;box-shadow:0 0 20px rgba(255,0,64,0.5),inset 0 0 15px rgba(255,0,64,0.2)!important;border-width:2px!important}
+.btn-option.selected .icon{transform:scale(1.15)}
+.btn-option.selected .label{color:#fff!important;font-weight:600}
+.grid-5 .btn-option .label{font-size:10px}
+.grid-4x4 .btn-option .label, .grid:not(.grid-5):not(.grid-4x4) .btn-option .label{font-size:10px}
+.time-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.time-slot{background:rgba(255,255,255,.03);border:1.5px solid transparent;border-radius:12px;padding:12px 6px;text-align:center;cursor:pointer;transition:all .18s}
+.time-slot:hover,.time-slot.selected{border-color:var(--hot);background:rgba(255,0,64,.15)}
+.time-slot .emoji{font-size:20px}
+.time-slot .time{font-size:15px;font-weight:700;margin:4px 0 2px}
+.time-slot .dur{font-size:10px;color:var(--muted)}
+.time-slot .name{font-size:9px;color:var(--accent2);margin-top:2px}
+textarea{width:100%;background:rgba(255,255,255,.05);border:1.5px solid rgba(255,45,120,.3);border-radius:12px;padding:14px;color:var(--text);font-size:14px;resize:none;height:100px;font-family:inherit;transition:border-color .2s}
+textarea:focus{outline:none;border-color:var(--hot);box-shadow:0 0 20px rgba(255,0,64,.2)}
+.actions{padding:12px 16px 20px;flex-shrink:0;background:linear-gradient(0deg,rgba(0,0,0,.3) 0%,transparent 100%)}
+.btn{width:100%;padding:15px;border:none;border-radius:12px;font-size:16px;font-weight:700;cursor:pointer;transition:all .18s}
+.btn-primary{background:linear-gradient(135deg,var(--hot),var(--accent));color:#fff;box-shadow:0 4px 20px rgba(255,0,64,.4)}
+.btn-primary:active{transform:scale(.97)}
+.btn-primary:disabled{opacity:.35;cursor:not-allowed;box-shadow:none}
+.btn-secondary{background:rgba(255,255,255,.08);color:var(--text);margin-top:8px}
+.btn-delete{background:rgba(255,0,64,.2);border:1px solid var(--hot);color:#fff;padding:6px 12px;border-radius:8px;font-size:12px;cursor:pointer;margin-top:8px}
+.btn-delete:hover{background:rgba(255,0,64,.4)}
+.confirm{text-align:center;padding:20px 0}
+.confirm .big{font-size:72px;display:block;margin-bottom:14px;animation:bounce .7s}
+@keyframes bounce{0%{transform:scale(0) rotate(-180deg);opacity:0}60%{transform:scale(1.2) rotate(5deg)}100%{transform:scale(1) rotate(0);opacity:1}}
+.confirm h2{font-size:22px;color:var(--gold);margin-bottom:12px;text-shadow:0 0 20px rgba(255,215,0,.3)}
+.confirm .info{color:var(--muted);font-size:14px;line-height:1.7;text-align:left;padding:0 10px}
+.confirm .info strong{color:var(--text);font-weight:600}
+.confirm .info .tag{display:inline-block;background:rgba(255,0,64,.2);border:1px solid var(--hot);border-radius:20px;padding:3px 10px;margin:3px;font-size:12px}
+.history-item{background:rgba(255,255,255,.03);border-radius:12px;padding:12px;margin-bottom:8px;border-left:3px solid var(--accent)}
+.history-item .title{font-size:14px;font-weight:600}
+.history-item .meta{font-size:11px;color:var(--muted);margin-top:3px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:14px}
+.stat{background:rgba(255,255,255,.04);border-radius:12px;padding:14px 8px;text-align:center;border:1px solid rgba(255,45,120,.1)}
+.stat .num{font-size:24px;font-weight:800;color:var(--gold);display:block;text-shadow:0 0 15px rgba(255,215,0,.4)}
+.stat .lbl{font-size:10px;color:var(--muted);margin-top:4px}
+.hidden{display:none!important}
+.msg{padding:10px 14px;border-radius:10px;margin-top:12px;font-size:13px;text-align:center}
+.msg.ok{background:rgba(34,197,94,.15);color:#22c55e;border:1px solid rgba(34,197,94,.3)}
+.msg.err{background:rgba(239,68,68,.15);color:#ef4444;border:1px solid rgba(239,68,68,.3)}
+.service-tag{display:inline-block;background:rgba(255,0,64,.15);border:1px solid var(--hot);border-radius:20px;padding:4px 12px;margin:3px;font-size:11px;animation:fadeIn .3s}
+@keyframes fadeIn{from{opacity:0;transform:scale(.9)}to{opacity:1;transform:scale(1)}}
+.divider{height:1px;background:linear-gradient(90deg,transparent,rgba(255,45,120,.3),transparent);margin:16px 0}
+h3{font-size:15px;margin-bottom:12px;color:var(--accent2);text-align:center;font-weight:600}
+.empty-hint{color:var(--muted);text-align:center;padding:24px;font-size:13px}
+.category-label{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:1px;margin:12px 0 8px;padding:0 4px}
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="header">
+    <span class="logo">💋</span>
+    <h1>Клуб Интимного Удовольствия</h1>
+    <p class="subtitle">Персональный сервис для самой желанной</p>
+  </div>
+  
+  <div class="content">
+    <!-- Step 1: Services -->
+    <div id="step1" class="card">
+      <div class="progress"><div class="dot active"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div></div>
+      <h2>✨ Выбери что хочешь</h2>
+      <div class="question">
+        <p>Можно несколько — нажми на нужные 💕</p>
+
+        <div class="category-label">🌸 НЕЖНОСТЬ</div>
+        <div class="grid grid-4x4" id="tendernessGrid">
+          <div class="btn-option" onclick="toggleTenderness(this)"><span class="icon">🫂</span><span class="label">Лежать и обниматься</span></div>
+          <div class="btn-option" onclick="toggleTenderness(this)"><span class="icon">💬</span><span class="label">Болтать без телефонов</span></div>
+          <div class="btn-option" onclick="toggleTenderness(this)"><span class="icon">📖</span><span class="label">Читать вслух</span></div>
+          <div class="btn-option" onclick="toggleTenderness(this)"><span class="icon">💆</span><span class="label">Массаж спины</span></div>
+          <div class="btn-option" onclick="toggleTenderness(this)"><span class="icon">🎬</span><span class="label">Фильм под пледом</span></div>
+          <div class="btn-option" onclick="toggleTenderness(this)"><span class="icon">🛁</span><span class="label">Ванна вместе</span></div>
+          <div class="btn-option" onclick="toggleTenderness(this)"><span class="icon">💇</span><span class="label">Гладить волосы</span></div>
+          <div class="btn-option" onclick="toggleTenderness(this)"><span class="icon">🧘</span><span class="label">Дышать в унисон</span></div>
+          <div class="btn-option" onclick="toggleTenderness(this)"><span class="icon">🍓</span><span class="label">Завтрак в постель</span></div>
+          <div class="btn-option" onclick="toggleTenderness(this)"><span class="icon">💃</span><span class="label">Танцевать при свечах</span></div>
+          <div class="btn-option" onclick="toggleTenderness(this)"><span class="icon">✍️</span><span class="label">Нежные записки</span></div>
+          <div class="btn-option" onclick="toggleTenderness(this)"><span class="icon">🍇</span><span class="label">Кормить фруктами</span></div>
+          <div class="btn-option" onclick="toggleTenderness(this)"><span class="icon">😚</span><span class="label">Целовать шею</span></div>
+          <div class="btn-option" onclick="toggleTenderness(this)"><span class="icon">👐</span><span class="label">Угадывать зоны</span></div>
+          <div class="btn-option" onclick="toggleTenderness(this)"><span class="icon">🤫</span><span class="label">Шептать желания</span></div>
+          <div class="btn-option" onclick="toggleTenderness(this)"><span class="icon">🤗</span><span class="label">Голыми под пледом</span></div>
+        </div>
+
+        <div id="servicesSection">
+        <div class="category-label">💋 Оральный секс</div>
+        <div class="grid grid-5">
+          <div class="btn-option" onclick="toggleService(this,'кунилингус')"><span class="icon">💋</span><span class="label">Кунилингус</span></div>
+          <div class="btn-option" onclick="toggleService(this,'анилингус')"><span class="icon">🍑</span><span class="label">Анилингус</span></div>
+          <div class="btn-option" onclick="toggleService(this,'минет')"><span class="icon">💦</span><span class="label">Минет</span></div>
+          <div class="btn-option" onclick="toggleService(this,'поцелуй')"><span class="icon">💌</span><span class="label">Поцелуй</span></div>
+          <div class="btn-option" onclick="toggleService(this,'69')"><span class="icon">💞</span><span class="label">69</span></div>
+        </div>
+        
+        <div class="category-label">🔥 Вагинальный секс</div>
+        <div class="grid">
+          <div class="btn-option" onclick="toggleService(this,'миссионерская')"><span class="icon">🛌</span><span class="label">Миссионерская</span></div>
+          <div class="btn-option" onclick="toggleService(this,'наездница')"><span class="icon">👸</span><span class="label">Наездница</span></div>
+          <div class="btn-option" onclick="toggleService(this,'догги')"><span class="icon">🐕</span><span class="label">Догги стайл</span></div>
+          <div class="btn-option" onclick="toggleService(this,'ложки')"><span class="icon">🥄</span><span class="label">Ложки</span></div>
+          <div class="btn-option" onclick="toggleService(this,'обратная')"><span class="icon">🔙</span><span class="label">Наездница обратная</span></div>
+          <div class="btn-option" onclick="toggleService(this,'стульчик')"><span class="icon">💺</span><span class="label">Стульчик</span></div>
+          <div class="btn-option" onclick="toggleService(this,'бабочка')"><span class="icon">🦋</span><span class="label">Бабочка</span></div>
+          <div class="btn-option" onclick="toggleService(this,'стоя')"><span class="icon">🧍</span><span class="label">Стоя</span></div>
+        </div>
+        
+        <div class="category-label">🎭 Ролевые игры</div>
+        <div class="grid">
+          <div class="btn-option" onclick="toggleService(this,'врач')"><span class="icon">👩‍⚕️</span><span class="label">Врач</span></div>
+          <div class="btn-option" onclick="toggleService(this,'учитель')"><span class="icon">👩‍🏫</span><span class="label">Учитель</span></div>
+          <div class="btn-option" onclick="toggleService(this,'начальник')"><span class="icon">👔</span><span class="label">Начальник</span></div>
+          <div class="btn-option" onclick="toggleService(this,'няня')"><span class="icon">👶</span><span class="label">Няня</span></div>
+          <div class="btn-option" onclick="toggleService(this,'полицейский')"><span class="icon">👮</span><span class="label">Полицейский</span></div>
+          <div class="btn-option" onclick="toggleService(this,'чужак')"><span class="icon">👽</span><span class="label">Чужак</span></div>
+          <div class="btn-option" onclick="toggleService(this,'стриптиз')"><span class="icon">👙</span><span class="label">Стриптиз</span></div>
+          <div class="btn-option" onclick="toggleService(this,'эротика')"><span class="icon">💫</span><span class="label">Эротика</span></div>
+        </div>
+        
+        <div class="category-label">⛓️ Фетиш и БДСМ</div>
+        <div class="grid">
+          <div class="btn-option" onclick="toggleService(this,'связывание')"><span class="icon">⛓️</span><span class="label">Связывание</span></div>
+          <div class="btn-option" onclick="toggleService(this,'плётка')"><span class="icon">⚓</span><span class="label">Плётка</span></div>
+          <div class="btn-option" onclick="toggleService(this,'доминирование')"><span class="icon">👑</span><span class="label">Доминирование</span></div>
+          <div class="btn-option" onclick="toggleService(this,'унижение')"><span class="icon">😇</span><span class="label">Унижение</span></div>
+          <div class="btn-option" onclick="toggleService(this,'экономка')"><span class="icon">🧹</span><span class="label">Экономка</span></div>
+          <div class="btn-option" onclick="toggleService(this,'наказание')"><span class="icon">📐</span><span class="label">Наказание</span></div>
+          <div class="btn-option" onclick="toggleService(this,'ошейник')"><span class="icon">🔗</span><span class="label">Ошейник</span></div>
+          <div class="btn-option" onclick="toggleService(this,'маски')"><span class="icon">🎭</span><span class="label">Маски</span></div>
+        </div>
+        
+        <div class="category-label">🎁 С аксессуарами</div>
+        <div class="grid">
+          <div class="btn-option" onclick="toggleService(this,'вибратор')"><span class="icon">🌀</span><span class="label">Вибратор</span></div>
+          <div class="btn-option" onclick="toggleService(this,'свечи')"><span class="icon">🕯️</span><span class="label">Свечи</span></div>
+          <div class="btn-option" onclick="toggleService(this,'масло')"><span class="icon">🧴</span><span class="label">Масло</span></div>
+          <div class="btn-option" onclick="toggleService(this,'перья')"><span class="icon">🪶</span><span class="label">Перья</span></div>
+          <div class="btn-option" onclick="toggleService(this,'лед')"><span class="icon">🧊</span><span class="label">Лёд</span></div>
+          <div class="btn-option" onclick="toggleService(this,'скотч')"><span class="icon">🩹</span><span class="label">Скотч</span></div>
+          <div class="btn-option" onclick="toggleService(this,'наручники')"><span class="icon">⚡</span><span class="label">Наручники</span></div>
+          <div class="btn-option" onclick="toggleService(this,'косметика')"><span class="icon">💄</span><span class="label">Косметика</span></div>
+        </div>
+        
+        <div class="category-label">📹 Экстрим и съёмка</div>
+        <div class="grid">
+          <div class="btn-option" onclick="toggleService(this,'съёмка')"><span class="icon">📹</span><span class="label">Съёмка</span></div>
+          <div class="btn-option" onclick="toggleService(this,'webcam')"><span class="icon">💻</span><span class="label">Webcam</span></div>
+          <div class="btn-option" onclick="toggleService(this,'фото')"><span class="icon">📸</span><span class="label">Фото</span></div>
+          <div class="btn-option" onclick="toggleService(this,'публично')"><span class="icon">🏖️</span><span class="label">Публично</span></div>
+          <div class="btn-option" onclick="toggleService(this,'опасно')"><span class="icon">⚠️</span><span class="label">Опасно</span></div>
+          <div class="btn-option" onclick="toggleService(this,'заложник')"><span class="icon">🤐</span><span class="label">Заложник</span></div>
+          <div class="btn-option" onclick="toggleService(this,'насилуют')"><span class="icon">😱</span><span class="label">Фантазия</span></div>
+          <div class="btn-option" onclick="toggleService(this,'принудительно')"><span class="icon">🔒</span><span class="label">Принудительно</span></div>
+        </div>
+        
+        <div class="category-label">🍑 Анальный секс</div>
+        <div class="grid grid-5">
+          <div class="btn-option" onclick="toggleService(this,'пробка')"><span class="icon">🔴</span><span class="label">Пробка</span></div>
+          <div class="btn-option" onclick="toggleService(this,'пальцем')"><span class="icon">👆</span><span class="label">Палец</span></div>
+          <div class="btn-option" onclick="toggleService(this,'насадкой')"><span class="icon">⬇️</span><span class="label">Насадка</span></div>
+          <div class="btn-option" onclick="toggleService(this,'членом')"><span class="icon">🍆</span><span class="label">Член</span></div>
+          <div class="btn-option" onclick="toggleService(this,'фаллоимитатор')"><span class="icon">🌶️</span><span class="label">Фаллоимитатор</span></div>
+        </div>
+        </div>
+        
+        <div id="selectedTags" style="text-align:center;margin-top:12px;min-height:28px"></div>
+      </div>
+      
+      <div class="divider"></div>
+      
+      <div class="question" id="q2" style="display:none">
+        <p>Какое настроение?</p>
+        <div class="grid grid-3">
+          <div class="btn-option" onclick="pick('mood',this,'романтично')"><span class="icon">❤️</span><span class="label">Романтик</span></div>
+          <div class="btn-option" onclick="pick('mood',this,'страстно')"><span class="icon">💥</span><span class="label">Страсть</span></div>
+          <div class="btn-option" onclick="pick('mood',this,'нежно')"><span class="icon">🌷</span><span class="label">Нежность</span></div>
+          <div class="btn-option" onclick="pick('mood',this,'игриво')"><span class="icon">🎲</span><span class="label">Игриво</span></div>
+          <div class="btn-option" onclick="pick('mood',this,'доминантно')"><span class="icon">💪</span><span class="label">Босс</span></div>
+          <div class="btn-option" onclick="pick('mood',this,'грязно')"><span class="icon">🖤</span><span class="label">Грязно</span></div>
+          <div class="btn-option" onclick="pick('mood',this,'голодно')"><span class="icon">🍯</span><span class="label">Голодный</span></div>
+          <div class="btn-option" onclick="pick('mood',this,'безумно')"><span class="icon">🤪</span><span class="label">Безумие</span></div>
+        </div>
+      </div>
+      
+      <div class="question" id="q3" style="display:none">
+        <p>Где предпочитаешь?</p>
+        <div class="grid">
+          <div class="btn-option" onclick="pick('location',this,'кровать')"><span class="icon">🛏️</span><span class="label">Кровать</span></div>
+          <div class="btn-option" onclick="pick('location',this,'диван')"><span class="icon">🛋️</span><span class="label">Диван</span></div>
+          <div class="btn-option" onclick="pick('location',this,'кухня')"><span class="icon">🍳</span><span class="label">Кухня</span></div>
+          <div class="btn-option" onclick="pick('location',this,'ванна')"><span class="icon">🛀</span><span class="label">Ванна</span></div>
+          <div class="btn-option" onclick="pick('location',this,'стол')"><span class="icon">🪑</span><span class="label">Стол</span></div>
+          <div class="btn-option" onclick="pick('location',this,'душ')"><span class="icon">🚿</span><span class="label">Душ</span></div>
+          <div class="btn-option" onclick="pick('location',this,'балкон')"><span class="icon">🌙</span><span class="label">Балкон</span></div>
+          <div class="btn-option" onclick="pick('location',this,'пол')"><span class="icon">🧎</span><span class="label">На полу</span></div>
+          <div class="btn-option" onclick="pick('location',this,'офис')"><span class="icon">💼</span><span class="label">Офис</span></div>
+          <div class="btn-option" onclick="pick('location',this,'машина')"><span class="icon">🚗</span><span class="label">Машина</span></div>
+          <div class="btn-option" onclick="pick('location',this,'улица')"><span class="icon">🌳</span><span class="label">Улица</span></div>
+          <div class="btn-option" onclick="pick('location',this,'лифт')"><span class="icon">🛗</span><span class="label">Лифт</span></div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Step 1.5: Date -->
+    <div id="step1_5" class="card hidden">
+      <div class="progress"><div class="dot active"></div><div class="dot active"></div><div class="dot"></div><div class="dot"></div></div>
+      <h2>📅 Выбери дату</h2>
+      <p style="color:var(--muted);font-size:12px;text-align:center;margin-bottom:14px">Когда хочешь записаться?</p>
+      <div class="time-grid" id="dateGrid"></div>
+    </div>
+    
+    <!-- Step 2: Time -->
+    <div id="step2" class="card hidden">
+      <div class="progress"><div class="dot active"></div><div class="dot active"></div><div class="dot"></div><div class="dot"></div></div>
+      <h2>🕐 Выбери время</h2>
+      <p style="color:var(--muted);font-size:12px;text-align:center;margin-bottom:14px">Доступные слоты на сегодня</p>
+      <div class="time-grid" id="timeSlots"></div>
+    </div>
+    
+    <!-- Step 3: Comment -->
+    <div id="step3" class="card hidden">
+      <div class="progress"><div class="dot active"></div><div class="dot active"></div><div class="dot active"></div><div class="dot"></div></div>
+      <h2>💬 Расскажи подробности</h2>
+      <p style="color:var(--muted);font-size:12px;text-align:center;margin-bottom:12px">Любые желания, фэнтези, ограничения...</p>
+      <textarea id="comment" placeholder="Опиши что хочешь... Можно писать что угодно 💭💦"></textarea>
+      <div style="margin-top:10px;text-align:center">
+        <button class="btn btn-secondary" onclick="showExamples()" style="font-size:12px;padding:8px 16px">💡 Примеры пожеланий</button>
+      </div>
+      <div id="examplesBox" style="display:none;margin-top:12px;padding:12px;background:rgba(255,255,255,.03);border-radius:10px;font-size:12px;color:var(--muted);line-height:1.6"></div>
+      <button class="btn btn-primary" onclick="goToConfirm()" id="submitFromComment" style="margin-top:16px">Далее →</button>
+    </div>
+    
+    <!-- Step 4: Confirm -->
+    <div id="step4" class="card hidden">
+      <div class="confirm">
+        <span class="big">💋</span>
+        <h2>Запись подтверждена!</h2>
+        <div class="info" id="confirmInfo"></div>
+        <div id="msgBox"></div>
+      </div>
+    </div>
+    
+    <!-- Step 5: History -->
+    <div id="step5" class="card hidden">
+      <h2>📊 Твоя статистика</h2>
+      <div class="stats" id="stats"></div>
+      <h3 style="margin-top:12px">📅 История записей</h3>
+      <div id="historyList"></div>
+    </div>
+  </div>
+  
+  <div class="actions">
+    <button id="historyBtn" class="btn btn-secondary" onclick="showHistory()">📋 Мои записи</button>
+    <button id="nextBtn" class="btn btn-primary" onclick="goNext()" disabled>Далее →</button>
+    <button id="submitBtn" class="btn btn-primary hidden" onclick="submit()" disabled>Записаться 💋</button>
+    <button id="confirmBtn" class="btn btn-primary hidden" onclick="submit()">Подтвердить 💋</button>
+    <button id="backBtn" class="btn btn-secondary hidden" onclick="goBack()">← Назад</button>
+    <button id="resetBtn" class="btn btn-primary hidden" onclick="reset()">💋 Новая запись</button>
+  </div>
+</div>
+
+<script>
+const booking = { services:[], mood:'', location:'', time:'', duration:'', comment:'', tenderness:false, selectedTenderness:[] };
+const history = JSON.parse(localStorage.getItem('oral_history')||'[]');
+const times = [
+  {t:'10:00',d:'30 мин',v:'🌅',n:'Утренняя'},
+  {t:'12:00',d:'45 мин',v:'☀️',n:'Дневной'},
+  {t:'14:00',d:'60 мин',v:'🌞',n:'Обеденный'},
+  {t:'16:00',d:'45 мин',v:'🌤️',n:'Послеобеденный'},
+  {t:'18:00',d:'60 мин',v:'🌆',n:'Вечерний'},
+  {t:'20:00',d:'90 мин',v:'🌙',n:'Романтик'},
+  {t:'22:00',d:'60 мин',v:'🌃',n:'Ночной'},
+  {t:'00:00',d:'∞',v:'🌑',n:'Полуночный'},
+  {t:'03:00',d:'30 мин',v:'🦉',n:'Совиный'}
+];
+const examples = [
+  "Хочу чтобы ты был агрессивнее... 💋",
+  "Свяжи мне руки, мне нравится подчиняться 👑",
+  "Съёмка на камеру — хочу посмотреть потом 📹",
+  "В Positions 69 — оба одновременно 😈",
+  "Масло и свечи, романтика 🕯️",
+  "В душ — вместе под водой 🚿",
+  "На кухонном столе, пока дети спят 🍳",
+  "Страпоном — хочу почувствовать себя мужчиной ⬆️",
+  "Плётка и ошейник — я твоя рабыня 🌸",
+  "Грязные разговоры — шепчи мне на ухо 💦"
+];
+let step=1;
+
+function renderDates() {
+  const dates = [];
+  const today = new Date();
+  for (let i = 0; i < 7; i++) {
+    const d = new Date(today);
+    d.setDate(d.getDate() + i);
+    const dayNames = ['Вс', 'Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб'];
+    const monthNames = ['янв', 'фев', 'мар', 'апр', 'май', 'июн', 'июл', 'авг', 'сен', 'окт', 'ноя', 'дек'];
+    dates.push({
+      date: d.toISOString().split('T')[0],
+      day: dayNames[d.getDay()],
+      num: d.getDate(),
+      month: monthNames[d.getMonth()]
+    });
+  }
+  document.getElementById('dateGrid').innerHTML = dates.map((d, i) => `
+    <div class="time-slot" onclick="pickDate(this, '${d.date}', '${d.day} ${d.num} ${d.month}')" data-idx="${i}">
+      <div class="emoji">${i === 0 ? '📅' : i === 1 ? '⚡' : '🗓️'}</div>
+      <div class="time">${d.day}</div>
+      <div class="dur">${d.num} ${d.month}</div>
+    </div>
+  `).join('');
+}
+
+function pickDate(el, date, label) {
+  document.querySelectorAll('#dateGrid .time-slot').forEach(b => b.classList.remove('selected'));
+  el.classList.add('selected');
+  booking.date = date;
+  booking.dateLabel = label;
+  checkReady();
+}
+
+function toggleService(el, service) {
+  el.classList.toggle('selected');
+  if (el.classList.contains('selected')) {
+    booking.services.push(service);
+  } else {
+    const idx = booking.services.indexOf(service);
+    if (idx > -1) booking.services.splice(idx, 1);
+  }
+  checkReady();
+  showSelectedServices();
+}
+
+function toggleTenderness(el) {
+  el.classList.toggle('selected');
+
+  // Собираем выбранные пункты нежности
+  const selectedItems = [];
+  document.querySelectorAll('#tendernessGrid .btn-option.selected').forEach(b => {
+    const label = b.querySelector('.label');
+    if (label) selectedItems.push(label.textContent.trim());
+  });
+  booking.selectedTenderness = selectedItems;
+  booking.tenderness = selectedItems.length > 0;
+
+  showSelectedServices();
+  checkReady();
+}
+
+function showSelectedServices() {
+  const container = document.getElementById('selectedTags');
+  if (!container) return;
+  let html = '';
+  // Всегда показываем нежность если выбрана
+  if (booking.tenderness && booking.selectedTenderness && booking.selectedTenderness.length > 0) {
+    html += '<span class="service-tag">🌸 Нежность</span>';
+  }
+  // Показываем услуги если есть
+  if (booking.services.length > 0) {
+    booking.services.forEach(s => {
+      html += `<span class="service-tag">${s}</span>`;
+    });
+  }
+  container.innerHTML = html;
+}
+
+function pick(type, el, val) {
+  el.closest('.grid').querySelectorAll('.btn-option').forEach(e => e.classList.remove('selected'));
+  el.classList.add('selected');
+  booking[type] = val;
+  
+  // Show next question based on selection
+  if (type === 'mood') {
+    const q3 = document.getElementById('q3');
+    if (q3) {
+      q3.style.display = 'block';
+      setTimeout(() => q3.scrollIntoView({ behavior: 'smooth', block: 'nearest' }), 100);
+    }
+  }
+  
+  checkReady();
+}
+
+function checkReady() {
+  const hasServices = booking.services.length > 0 || booking.tenderness;
+  const hasMood = booking.mood !== '';
+  const hasLocation = booking.location !== '';
+  const hasDate = booking.date !== '';
+
+  // Показываем вопросы прогрессивно
+  const q2 = document.getElementById('q2');
+  const q3 = document.getElementById('q3');
+  const step1_5 = document.getElementById('step1_5');
+
+  if (hasServices) {
+    q2?.style.setProperty('display', 'block');
+  }
+  // q3 показываем когда есть услуги (не только после настроения)
+  if (hasServices) {
+    q3?.style.setProperty('display', 'block');
+  }
+  if (hasMood) {
+    setTimeout(() => q3?.scrollIntoView({ behavior: 'smooth', block: 'nearest' }), 100);
+  }
+
+  // Показываем выбор даты после выбора места
+  if (hasLocation) {
+    step1_5?.style.setProperty('display', 'block');
+    setTimeout(() => step1_5?.scrollIntoView({ behavior: 'smooth', block: 'nearest' }), 100);
+  }
+
+  // Кнопка активна если есть услуги/нежность
+  const canProceed = hasServices;
+  document.getElementById('nextBtn').disabled = !canProceed;
+}
+
+function goNext() {
+  const hasServices = booking.services.length > 0 || booking.tenderness;
+  // Нежность не требует настроения и локации - это просто объятия
+  if (booking.tenderness) {
+    step = 2;
+    document.getElementById('step1').classList.add('hidden');
+    document.getElementById('step2').classList.remove('hidden');
+    renderTimes();
+    showBtns(['backBtn', 'submitBtn']);
+    return;
+  }
+  if (!hasServices) return;
+
+  // Если дата уже выбрана, идём к времени
+  if (booking.date) {
+    step = 2;
+    document.getElementById('step1').classList.add('hidden');
+    document.getElementById('step1_5').classList.add('hidden');
+    document.getElementById('step2').classList.remove('hidden');
+    renderTimes();
+    showBtns(['backBtn', 'submitBtn']);
+  } else {
+    // Иначе показываем выбор даты
+    step = 2;
+    document.getElementById('step1').classList.add('hidden');
+    document.getElementById('step1_5').classList.remove('hidden');
+    renderDates();
+    showBtns(['backBtn', 'nextBtn']);
+  }
+}
+
+function renderTimes() {
+  // Убираем проверку наложения - все слоты доступны
+  document.getElementById('timeSlots').innerHTML = times.map((s, i) => `
+    <div class="time-slot" onclick="pickTime(this, ${i})">
+      <span class="emoji">${s.v}</span>
+      <div class="time">${s.t}</div>
+      <div class="dur">${s.d}</div>
+      <div class="name">${s.n}</div>
+    </div>
+  `).join('');
+}
+
+function pickTime(el, i) {
+  document.querySelectorAll('.time-slot').forEach(s => s.classList.remove('selected'));
+  el.classList.add('selected');
+  booking.time = times[i].t;
+  booking.duration = times[i].d;
+  document.getElementById('submitBtn').disabled = false;
+  setTimeout(() => {
+    step = 3;
+    document.getElementById('step2').classList.add('hidden');
+    document.getElementById('step3').classList.remove('hidden');
+    showBtns(['backBtn']);
+  }, 400);
+}
+
+function showExamples() {
+  const box = document.getElementById('examplesBox');
+  if (box.style.display === 'none') {
+    box.innerHTML = examples.map(e => `<div style="margin-bottom:8px;cursor:pointer" onclick="insertExample('${e.replace(/'/g, "\\'")}')">"${e}"</div>`).join('<div class="divider"></div>');
+    box.style.display = 'block';
+  } else {
+    box.style.display = 'none';
+  }
+}
+
+function insertExample(text) {
+  const ta = document.getElementById('comment');
+  ta.value = (ta.value ? ta.value + '\n' : '') + text;
+}
+
+async function submit() {
+  const btn = document.getElementById('submitBtn');
+  btn.disabled = true;
+  btn.textContent = 'Отправляем...';
+  
+  try {
+    const r = await fetch('/api/book', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify(booking)
+    });
+    const d = await r.json();
+    
+    if (d.ok) {
+      history.unshift({
+        ...booking,
+        score: Math.floor(Math.random() * 3) + 7,
+        date: new Date().toISOString()
+      });
+      localStorage.setItem('oral_history', JSON.stringify(history));
+      
+      step = 4;
+      document.getElementById('step2').classList.add('hidden');
+      document.getElementById('step3').classList.add('hidden');
+      document.getElementById('step4').classList.remove('hidden');
+      
+      const servicesStr = booking.tenderness ? '🌸 Нежность' : booking.services.join(' · ');
+      document.getElementById('confirmInfo').innerHTML = `
+        ${booking.dateLabel ? `<strong>📅 ${booking.dateLabel}</strong><br>` : ''}
+        <strong>${booking.time}</strong> — ${booking.duration}<br>
+        <div style="margin:8px 0">${booking.services.map(s => `<span class="tag">${s}</span>`).join('')}</div>
+        ${booking.tenderness ? '' : `🎭 Настроение: <strong>${booking.mood}</strong><br>📍 Место: <strong>${booking.location}</strong><br>`}
+        ${booking.comment ? `<div class="divider"></div>💬 <em>"${booking.comment}"</em>` : ''}
+      `;
+      
+      document.getElementById('msgBox').innerHTML = d.notify_sent 
+        ? '<div class="msg ok">✅ Это время свободно для записи! Вы записаны 💋</div>'
+        : '<div class="msg err">⚠️ Уведомление не отправлено</div>';
+      
+      showBtns(['historyBtn', 'resetBtn']);
+    }
+  } catch (e) {
+    document.getElementById('msgBox').innerHTML = '<div class="msg err">❌ Ошибка сети</div>';
+    btn.disabled = false;
+    btn.textContent = 'Записаться 💋';
+  }
+}
+
+function showHistory() {
+  step = 5;
+  document.getElementById('step4').classList.add('hidden');
+  document.getElementById('step5').classList.remove('hidden');
+  
+  const total = history.length;
+  const avg = total ? (history.reduce((s, r) => s + r.score, 0) / total).toFixed(1) : '—';
+  const best = total ? Math.max(...history.map(r => r.score)) : '—';
+  
+  document.getElementById('stats').innerHTML = `
+    <div class="stat"><span class="num">${total}</span><span class="lbl">Записей</span></div>
+    <div class="stat"><span class="num">${avg}</span><span class="lbl">Средний балл</span></div>
+    <div class="stat"><span class="num">${best}</span><span class="lbl">Лучший</span></div>
+  `;
+  
+  document.getElementById('historyList').innerHTML = total
+    ? history.slice(0, 20).map((h, idx) => `
+        <div class="history-item">
+          <div class="title">${h.time} — ${h.duration} ${h.dateLabel ? '📅 ' + h.dateLabel : ''}</div>
+          <div class="meta">${h.services?.slice(0,3).join(', ') || '—'}${h.comment ? '<br>💬 ' + h.comment.slice(0, 50) : ''}</div>
+          <button class="btn-delete" onclick="deleteBooking(${idx})">🗑️</button>
+        </div>
+      `).join('')
+    : '<div class="empty-hint">Пока нет записей. Первая будет исторической! 💋</div>';
+  
+  showBtns(['historyBtn', 'resetBtn', 'nextBtn']);
+}
+
+function goBack() {
+  const step1 = document.getElementById('step1');
+  const step1_5 = document.getElementById('step1_5');
+  const step2 = document.getElementById('step2');
+  const step3 = document.getElementById('step3');
+  const step4 = document.getElementById('step4');
+  const step5 = document.getElementById('step5');
+
+  // Если сейчас на шаге истории — вернуться к подтверждению
+  if (!step5.classList.contains('hidden')) {
+    step5.classList.add('hidden');
+    step4.classList.remove('hidden');
+    showBtns(['historyBtn', 'resetBtn']);
+    return;
+  }
+
+  // Если сейчас на шаге подтверждения — вернуться к комментарию
+  if (!step4.classList.contains('hidden')) {
+    step4.classList.add('hidden');
+    step3.classList.remove('hidden');
+    showBtns(['backBtn', 'nextBtn']);
+    return;
+  }
+
+  // Если сейчас на шаге комментария — вернуться к времени
+  if (!step3.classList.contains('hidden')) {
+    step3.classList.add('hidden');
+    step2.classList.remove('hidden');
+    showBtns(['backBtn', 'submitBtn']);
+    return;
+  }
+
+  // Если сейчас на шаге времени — вернуться к дате
+  if (!step2.classList.contains('hidden')) {
+    step2.classList.add('hidden');
+    if (step1_5 && !step1_5.classList.contains('hidden')) {
+      // Были на шаге даты
+      step1_5.classList.add('hidden');
+    }
+    step1.classList.remove('hidden');
+    showBtns(['nextBtn', 'historyBtn']);
+    return;
+  }
+
+  // Если сейчас на шаге даты — вернуться к выбору услуг
+  if (step1_5 && !step1_5.classList.contains('hidden')) {
+    step1_5.classList.add('hidden');
+    step1.classList.remove('hidden');
+    showBtns(['nextBtn', 'historyBtn']);
+  }
+}
+
+function goToConfirm() {
+  // Сбор комментария
+  booking.comment = document.getElementById('comment').value.trim();
+  // Переход к подтверждению
+  step = 4;
+  document.getElementById('step3').classList.add('hidden');
+  document.getElementById('step4').classList.remove('hidden');
+  showBtns(['backBtn', 'submitBtn']);
+  renderConfirm();
+}
+
+function renderConfirm() {
+  const servicesStr = booking.tenderness ? '🌸 Нежность' : booking.services.join(' · ');
+  document.getElementById('confirmInfo').innerHTML = `
+    ${booking.dateLabel ? `<strong>📅 ${booking.dateLabel}</strong><br>` : ''}
+    <strong>${booking.time}</strong> — ${booking.duration}<br>
+    <div style="margin:8px 0">${booking.services.map(s => `<span class="tag">${s}</span>`).join('')}</div>
+    ${booking.tenderness ? '' : `🎭 Настроение: <strong>${booking.mood}</strong><br>📍 Место: <strong>${booking.location}</strong><br>`}
+    ${booking.comment ? `<div class="divider"></div>💬 <em>"${booking.comment}"</em>` : ''}
+  `;
+}
+
+function reset() {
+  Object.keys(booking).forEach(k => {
+    if (Array.isArray(booking[k])) booking[k] = [];
+    else booking[k] = '';
+  });
+  step = 1;
+  document.querySelectorAll('.btn-option, .time-slot').forEach(e => e.classList.remove('selected'));
+  document.getElementById('q2').style.display = 'none';
+  document.getElementById('q3').style.display = 'none';
+  document.getElementById('comment').value = '';
+  document.getElementById('selectedTags').innerHTML = '';
+  document.getElementById('examplesBox').style.display = 'none';
+  document.getElementById('submitBtn').disabled = true;
+  document.getElementById('nextBtn').disabled = true;
+  document.getElementById('step1').classList.remove('hidden');
+  ['step2','step3','step4','step5'].forEach(s => document.getElementById(s).classList.add('hidden'));
+}
+
+async function deleteBooking(idx) {
+  if (!confirm('Удалить эту запись?')) return;
+  history.splice(idx, 1);
+  localStorage.setItem('oral_history', JSON.stringify(history));
+  showHistory();
+}
+
+function showBtns(ids) {
+  ['nextBtn', 'submitBtn', 'historyBtn', 'backBtn', 'resetBtn'].forEach(id => {
+    document.getElementById(id).classList.toggle('hidden', !ids.includes(id));
+  });
+}
+
+document.getElementById('submitBtn').disabled = true;
+</script>
+</body>
+</html>

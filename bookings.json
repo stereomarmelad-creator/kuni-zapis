@@ -1,0 +1,532 @@
+[
+  {
+    "mood": "страстный",
+    "location": "кресло",
+    "intensity": "лёгкий",
+    "time": "20:00",
+    "duration": "90 мин",
+    "id": 1,
+    "date": "2026-08-12T17:01:33.040883"
+  },
+  {
+    "mood": "страстный",
+    "location": "кровать",
+    "intensity": "средний",
+    "time": "20:00",
+    "duration": "90 мин",
+    "id": 2,
+    "date": "2026-08-12T17:03:48.030108"
+  },
+  {
+    "mood": "страстный",
+    "location": "кровать",
+    "intensity": "средний",
+    "time": "20:00",
+    "duration": "90 мин",
+    "id": 3,
+    "date": "2026-08-12T17:09:16.191158"
+  },
+  {
+    "services": [
+      "кунилингус"
+    ],
+    "mood": "страстно",
+    "location": "кровать",
+    "time": "12:00",
+    "duration": "45 мин",
+    "comment": "",
+    "id": 4,
+    "date": "2026-08-12T17:18:37.747604"
+  },
+  {
+    "services": [
+      "кунилингус"
+    ],
+    "mood": "страстно",
+    "location": "кровать",
+    "time": "20:00",
+    "duration": "90 мин",
+    "comment": "",
+    "id": 5,
+    "date": "2026-08-12T17:27:52.140883"
+  },
+  {
+    "services": [
+      "кунилингус",
+      "миссионерская"
+    ],
+    "mood": "страстно",
+    "location": "кровать",
+    "time": "20:00",
+    "duration": "90 мин",
+    "comment": "",
+    "id": 6,
+    "date": "2026-08-12T17:51:45.232070"
+  },
+  {
+    "services": [
+      "нежность"
+    ],
+    "mood": "",
+    "location": "",
+    "time": "18:00",
+    "duration": "60 мин",
+    "comment": "",
+    "tenderness": true,
+    "id": 7,
+    "date": "2026-08-12T19:21:06.468801"
+  },
+  {
+    "tenderness": true,
+    "services": [
+      "нежность"
+    ],
+    "mood": "",
+    "location": "",
+    "time": "18:00",
+    "duration": "60 мин",
+    "comment": "",
+    "id": 8,
+    "date": "2026-08-12T19:21:21.363001"
+  },
+  {
+    "services": [
+      "нежность"
+    ],
+    "mood": "",
+    "location": "",
+    "time": "18:00",
+    "duration": "60 мин",
+    "comment": "",
+    "tenderness": true,
+    "id": 9,
+    "date": "2026-08-12T19:22:13.007746"
+  },
+  {
+    "services": [
+      "нежность"
+    ],
+    "mood": "",
+    "location": "",
+    "time": "12:00",
+    "duration": "45 мин",
+    "comment": "",
+    "tenderness": true,
+    "id": 10,
+    "date": "2026-08-12T19:22:20.254528"
+  },
+  {
+    "services": [
+      "нежность"
+    ],
+    "mood": "",
+    "location": "",
+    "time": "03:00",
+    "duration": "30 мин",
+    "comment": "",
+    "tenderness": true,
+    "id": 11,
+    "date": "2026-08-12T19:43:27.144814"
+  },
+  {
+    "services": [
+      "нежность"
+    ],
+    "mood": "",
+    "location": "",
+    "time": "16:00",
+    "duration": "45 мин",
+    "comment": "",
+    "tenderness": true,
+    "id": 12,
+    "date": "2026-08-12T19:46:44.489442"
+  },
+  {
+    "tenderness": true,
+    "selectedTenderness": [
+      "Лежать и обниматься",
+      "Болтать без телефонов"
+    ],
+    "time": "2024-01-15 14:00",
+    "duration": "1 час",
+    "location": "дома",
+    "comment": "",
+    "services": [
+      "Лежать и обниматься",
+      "Болтать без телефонов"
+    ],
+    "id": 13,
+    "date": "2026-08-12T20:00:59.980929"
+  },
+  {
+    "tenderness": false,
+    "services": [
+      "кунилингус"
+    ],
+    "mood": "романтично",
+    "location": "кровать",
+    "time": "18:00",
+    "duration": "60 мин",
+    "comment": "",
+    "id": 14,
+    "date": "2026-08-12T20:13:59.354912"
+  },
+  {
+    "tenderness": false,
+    "services": [
+      "кунилингус",
+      "анилингус"
+    ],
+    "mood": "романтично",
+    "location": "кровать",
+    "time": "2024-01-15 20:00",
+    "duration": "1 час",
+    "comment": "",
+    "id": 15,
+    "date": "2026-08-12T20:25:09.078839"
+  },
+  {
+    "services": [
+      "кунилингус",
+      "69",
+      "начальник",
+      "связывание",
+      "съёмка",
+      "членом"
+    ],
+    "mood": "страстно",
+    "location": "офис",
+    "time": "22:00",
+    "duration": "60 мин",
+    "comment": "",
+    "selectedTenderness": [],
+    "tenderness": false,
+    "id": 16,
+    "date": "2026-08-12T20:36:54.769215"
+  },
+  {
+    "services": [
+      "анилингус",
+      "догги",
+      "полицейский",
+      "плётка",
+      "наручники",
+      "публично",
+      "членом",
+      "пробка"
+    ],
+    "mood": "игриво",
+    "location": "пол",
+    "time": "18:00",
+    "duration": "60 мин",
+    "comment": "",
+    "selectedTenderness": [],
+    "tenderness": false,
+    "id": 17,
+    "date": "2026-08-12T20:38:56.884026"
+  },
+  {
+    "tenderness": false,
+    "services": [
+      "кунилингус",
+      "анилингус"
+    ],
+    "mood": "романтично",
+    "location": "кровать",
+    "date": "2026-08-12T20:44:14.735053",
+    "dateLabel": "Пн 13 авг",
+    "time": "20:00",
+    "duration": "90 мин",
+    "comment": "Хочу свечки и массаж",
+    "id": 18
+  },
+  {
+    "tenderness": false,
+    "services": [
+      "кунилингус",
+      "анилингус"
+    ],
+    "mood": "романтично",
+    "location": "кровать",
+    "date": "2026-08-12T20:45:08.247480",
+    "dateLabel": "Пн 13 авг",
+    "time": "20:00",
+    "duration": "90 мин",
+    "comment": "Хочу свечки и массаж",
+    "id": 19
+  },
+  {
+    "tenderness": false,
+    "services": [
+      "кунилингус"
+    ],
+    "mood": "романтично",
+    "location": "кровать",
+    "date": "2026-08-12T20:45:30.412888",
+    "dateLabel": "Пн 13 авг",
+    "time": "20:00",
+    "duration": "90 мин",
+    "comment": "Хочу свечки",
+    "id": 20
+  },
+  {
+    "tenderness": false,
+    "services": [
+      "кунилингус",
+      "анилингус"
+    ],
+    "mood": "романтично",
+    "location": "кровать",
+    "date": "2026-08-12T20:45:56.575489",
+    "dateLabel": "Сб 15 авг",
+    "time": "20:00",
+    "duration": "90 мин",
+    "comment": "Хочу свечки и массаж",
+    "id": 21
+  },
+  {
+    "services": [
+      "минет"
+    ],
+    "mood": "романтично",
+    "location": "стол",
+    "time": "00:00",
+    "duration": "∞",
+    "comment": "",
+    "date": "2026-08-12T20:47:29.513318",
+    "dateLabel": "Ср 12 авг",
+    "id": 22
+  },
+  {
+    "services": [
+      "масло",
+      "экономка"
+    ],
+    "mood": "грязно",
+    "location": "улица",
+    "time": "03:00",
+    "duration": "30 мин",
+    "comment": "",
+    "date": "2026-08-12T20:48:02.761619",
+    "dateLabel": "Чт 13 авг",
+    "id": 23
+  },
+  {
+    "tenderness": false,
+    "services": [
+      "кунилингус"
+    ],
+    "mood": "романтично",
+    "location": "кровать",
+    "date": "2026-08-12T20:54:57.362531",
+    "dateLabel": "Пн 13 авг",
+    "time": "20:00",
+    "duration": "90 мин",
+    "comment": "Хочу свечки и массаж",
+    "id": 24
+  },
+  {
+    "tenderness": false,
+    "services": [
+      "кунилингус"
+    ],
+    "mood": "романтично",
+    "location": "кровать",
+    "date": "2026-08-12T20:55:49.771178",
+    "dateLabel": "Сб 15 авг",
+    "time": "20:00",
+    "duration": "90 мин",
+    "comment": "Хочу свечки и массаж",
+    "id": 25
+  },
+  {
+    "tenderness": false,
+    "services": [
+      "кунилингус"
+    ],
+    "mood": "романтично",
+    "location": "кровать",
+    "date": "2026-08-12T20:56:21.866753",
+    "dateLabel": "Сб 15 авг",
+    "time": "20:00",
+    "duration": "90 мин",
+    "comment": "",
+    "id": 26
+  },
+  {
+    "tenderness": false,
+    "services": [
+      "кунилингус"
+    ],
+    "mood": "романтично",
+    "location": "кровать",
+    "date": "2026-08-12T20:56:22.180028",
+    "dateLabel": "Вс 16 авг",
+    "time": "22:00",
+    "duration": "60 мин",
+    "comment": "Хочу свечки и массаж",
+    "id": 27
+  },
+  {
+    "tenderness": false,
+    "services": [
+      "кунилингус"
+    ],
+    "mood": "романтично",
+    "location": "кровать",
+    "date": "2026-08-12T21:02:53.152487",
+    "dateLabel": "Пн 13 авг",
+    "time": "20:00",
+    "duration": "90 мин",
+    "comment": "Хочу свечки",
+    "id": 28
+  },
+  {
+    "tenderness": false,
+    "services": [
+      "кунилингус"
+    ],
+    "mood": "романтично",
+    "location": "кровать",
+    "date": "2026-08-12T21:03:36.534001",
+    "dateLabel": "Пн 13 авг",
+    "time": "20:00",
+    "duration": "90 мин",
+    "comment": "Тестовое сообщение",
+    "id": 29
+  },
+  {
+    "tenderness": false,
+    "services": [
+      "кунилингус"
+    ],
+    "mood": "романтично",
+    "location": "кровать",
+    "date": "2026-08-12T21:04:12.088378",
+    "dateLabel": "Пн 13 авг",
+    "time": "20:00",
+    "duration": "90 мин",
+    "comment": "Проверка комментария в Telegram",
+    "id": 30
+  },
+  {
+    "tenderness": false,
+    "services": [
+      "кунилингус"
+    ],
+    "mood": "романтично",
+    "location": "кровать",
+    "date": "2026-08-12T21:04:33.983115",
+    "dateLabel": "Пн 13 авг",
+    "time": "20:00",
+    "duration": "90 мин",
+    "comment": "Ещё тест комментария",
+    "id": 31
+  },
+  {
+    "services": [
+      "кунилингус"
+    ],
+    "mood": "нежно",
+    "location": "душ",
+    "time": "22:00",
+    "duration": "60 мин",
+    "comment": "Ndjdn",
+    "date": "2026-08-12T21:12:20.592349",
+    "dateLabel": "Ср 12 авг",
+    "id": 32
+  },
+  {
+    "services": [
+      "кунилингус"
+    ],
+    "mood": "нежно",
+    "location": "душ",
+    "time": "22:00",
+    "duration": "60 мин",
+    "comment": "Ndjdn",
+    "date": "2026-08-12T21:12:20.700131",
+    "dateLabel": "Ср 12 авг",
+    "id": 33
+  },
+  {
+    "services": [
+      "кунилингус"
+    ],
+    "mood": "игриво",
+    "location": "кровать",
+    "time": "22:00",
+    "duration": "60 мин",
+    "comment": "Съёмка на камеру — хочу посмотреть потом 📹",
+    "selectedTenderness": [],
+    "tenderness": false,
+    "date": "2026-08-12T21:28:04.730677",
+    "dateLabel": "Ср 12 авг",
+    "id": 34
+  },
+  {
+    "services": [
+      "ложки",
+      "пальцем"
+    ],
+    "mood": "игриво",
+    "location": "кровать",
+    "time": "22:00",
+    "duration": "60 мин",
+    "comment": "",
+    "date": "2026-08-12T21:30:05.451067",
+    "dateLabel": "Ср 12 авг",
+    "id": 35
+  },
+  {
+    "services": [
+      "Массаж спины"
+    ],
+    "mood": "романтично",
+    "location": "кровать",
+    "time": "22:00",
+    "duration": "60 мин",
+    "comment": "Льь",
+    "tenderness": true,
+    "selectedTenderness": [
+      "Массаж спины"
+    ],
+    "id": 36,
+    "date": "2026-08-12T21:55:09.951205"
+  },
+  {
+    "tenderness": true,
+    "selectedTenderness": [
+      "Массаж спины"
+    ],
+    "services": [
+      "Массаж спины",
+      "кунилингус"
+    ],
+    "mood": "романтично",
+    "location": "кровать",
+    "date": "2026-08-12T21:57:15.603032",
+    "dateLabel": "Пн 13 авг",
+    "time": "20:00",
+    "duration": "90 мин",
+    "comment": "Тест",
+    "id": 37
+  },
+  {
+    "services": [
+      "Массаж спины",
+      "кунилингус"
+    ],
+    "mood": "романтично",
+    "location": "стол",
+    "time": "22:00",
+    "duration": "60 мин",
+    "comment": "",
+    "tenderness": true,
+    "selectedTenderness": [
+      "Массаж спины"
+    ],
+    "id": 38,
+    "date": "2026-08-12T21:58:04.641864"
+  }
+]
